@@ -60,6 +60,7 @@
   "components.ergoExplorer.description": "Ergo Explorer adalah antarmuka Anda dengan blockchain. Pantau setiap transaksi yang dilakukan secara real-time. Atau, lihat metrik yang dikurasi komunitas di ergo.watch.",
   "components.ergoExplorer.ergExplorerAltFrontend": "ErgExplorer (frontend alternatif)",
   "components.ergoExplorer.ergoExplorer": "Ergo Explorer",
+  "components.ergoExplorer.ergoScanAltBackend": "ErgoScan (backend alternatif)",
   "components.ergoExplorer.ergoWatch": "Ergo.Watch",
   "components.ergoExplorer.metrics": "Metrik",
   "components.ergoExplorer.sigmaSpaceAltBackend": "SigmaSpace (backend alternatif)",

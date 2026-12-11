@@ -513,6 +513,12 @@
       "value": "Ergo 浏览器"
     }
   ],
+  "components.ergoExplorer.ergoScanAltBackend": [
+    {
+      "type": 0,
+      "value": "ErgoScan (备用后端)"
+    }
+  ],
   "components.ergoExplorer.ergoWatch": [
     {
       "type": 0,

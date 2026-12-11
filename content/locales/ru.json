@@ -52,6 +52,7 @@
   "components.ergoExplorer.description": "Ergo Explorer — это ваш интерфейс к блокчейну. Наблюдайте за каждой транзакцией в режиме реального времени. Или просматривайте метрики, собранные сообществом, на ergo.watch.",
   "components.ergoExplorer.ergExplorerAltFrontend": "ErgExplorer (альтернативный фронтенд)",
   "components.ergoExplorer.ergoExplorer": "Ergo Explorer",
+  "components.ergoExplorer.ergoScanAltBackend": "ErgoScan (альтернативный бэкенд)",
   "components.ergoExplorer.ergoWatch": "Ergo.Watch",
   "components.ergoExplorer.metrics": "Метрики",
   "components.ergoExplorer.sigmaSpaceAltBackend": "SigmaSpace (альтернативный бэкенд)",

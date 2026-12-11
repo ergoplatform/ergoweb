@@ -51,6 +51,7 @@
   "components.ergoExplorer.description": "Az Ergo Explorer a te felületed a blokklánchoz. Kövesd nyomon az összes tranzakciót valós időben. Vagy nézd meg a közösség által összeállított metrikákat az ergo.watch oldalon.",
   "components.ergoExplorer.ergExplorerAltFrontend": "ErgExplorer (alternatív frontend)",
   "components.ergoExplorer.ergoExplorer": "Ergo Felfedező",
+  "components.ergoExplorer.ergoScanAltBackend": "ErgoScan (alternatív backend)",
   "components.ergoExplorer.ergoWatch": "Ergo.Watch",
   "components.ergoExplorer.metrics": "Metrikák",
   "components.ergoExplorer.sigmaSpaceAltBackend": "SigmaSpace (alternatív backend)",

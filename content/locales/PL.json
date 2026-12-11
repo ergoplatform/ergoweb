@@ -51,6 +51,7 @@
   "components.ergoExplorer.description": "Ergo Explorer to twój interfejs do blockchaina. Obserwuj każdą transakcję w czasie rzeczywistym. Możesz też przeglądać metryki społeczności na ergo.watch.",
   "components.ergoExplorer.ergExplorerAltFrontend": "ErgExplorer (alternatywny frontend)",
   "components.ergoExplorer.ergoExplorer": "Ergo Explorer",
+  "components.ergoExplorer.ergoScanAltBackend": "ErgoScan (alternatywny backend)",
   "components.ergoExplorer.ergoWatch": "Ergo.Watch",
   "components.ergoExplorer.metrics": "Metryki",
   "components.ergoExplorer.sigmaSpaceAltBackend": "SigmaSpace (alternatywny backend)",

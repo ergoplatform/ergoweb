@@ -493,6 +493,12 @@
       "value": "Ergo Felfedező"
     }
   ],
+  "components.ergoExplorer.ergoScanAltBackend": [
+    {
+      "type": 0,
+      "value": "ErgoScan (alternatív backend)"
+    }
+  ],
   "components.ergoExplorer.ergoWatch": [
     {
       "type": 0,

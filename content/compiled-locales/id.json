@@ -417,6 +417,12 @@
       "value": "Ergo Explorer"
     }
   ],
+  "components.ergoExplorer.ergoScanAltBackend": [
+    {
+      "type": 0,
+      "value": "ErgoScan (backend alternatif)"
+    }
+  ],
   "components.ergoExplorer.ergoWatch": [
     {
       "type": 0,

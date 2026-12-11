@@ -79,6 +79,20 @@ export default function Explore() {
               <span className="w-4 h-4 ml-2">{getIconComponentByName('ArrowRightWhite')}</span>
             </button>
           </Link>
+          <Link href="https://ergoscan.me/" target="_blank" rel="noopener noreferrer">
+            <button
+              type="submit"
+              className="py-1 px-4 inline-flex items-center whitespace-nowrap inline-block rounded-full text-white font-vinila-extended text-[14px] md:text-[16px] bg-brand-orange hover:brightness-125 hover:scale-110 transform transition-transform ease-in-out"
+            >
+              <span>
+                <FormattedMessage
+                  id="components.ergoExplorer.ergoScanAltBackend"
+                  defaultMessage="ErgoScan (alternative backend)"
+                />
+              </span>
+              <span className="w-4 h-4 ml-2">{getIconComponentByName('ArrowRightWhite')}</span>
+            </button>
+          </Link>
         </div>
       </div>
     </div>

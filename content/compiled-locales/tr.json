@@ -421,6 +421,12 @@
       "value": "Ergo Gezgini"
     }
   ],
+  "components.ergoExplorer.ergoScanAltBackend": [
+    {
+      "type": 0,
+      "value": "ErgoScan (alternatif arka uç)"
+    }
+  ],
   "components.ergoExplorer.ergoWatch": [
     {
       "type": 0,
