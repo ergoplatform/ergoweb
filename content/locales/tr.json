@@ -60,6 +60,7 @@
   "components.ergoExplorer.description": "Ergo Gezgini, blok zinciri ile arayüzünüzdür. Her işlemi gerçek zamanlı olarak izleyin. Veya topluluk tarafından derlenen metrikleri ergo.watch'ta görüntüleyin.",
   "components.ergoExplorer.ergExplorerAltFrontend": "ErgExplorer (alternatif arayüz)",
   "components.ergoExplorer.ergoExplorer": "Ergo Gezgini",
+  "components.ergoExplorer.ergoScanAltBackend": "ErgoScan (alternatif arka uç)",
   "components.ergoExplorer.ergoWatch": "Ergo.Watch",
   "components.ergoExplorer.metrics": "Metrikler",
   "components.ergoExplorer.sigmaSpaceAltBackend": "SigmaSpace (alternatif arka uç)",

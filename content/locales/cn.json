@@ -51,6 +51,7 @@
   "components.ergoExplorer.description": "Ergo浏览器是您与区块链的接口。实时查看每一笔交易。或者，在ergo.watch上查看社区整理的指标。",
   "components.ergoExplorer.ergExplorerAltFrontend": "ErgExplorer (备用前端)",
   "components.ergoExplorer.ergoExplorer": "Ergo 浏览器",
+  "components.ergoExplorer.ergoScanAltBackend": "ErgoScan (备用后端)",
   "components.ergoExplorer.ergoWatch": "Ergo.Watch",
   "components.ergoExplorer.metrics": "指标",
   "components.ergoExplorer.sigmaSpaceAltBackend": "SigmaSpace (备用后端)",
